@@ -91,7 +91,7 @@
 </head>
 <body>
   <main>
-    <h1>Request Help 2.0</h1>
+    <h1>Request Help 2.1</h1>
     <div class="status" id="status">Broker: <b>connecting…</b></div>
 
     <div class="row">
@@ -130,7 +130,7 @@
 
     // The page will only send a browser location whose reported accuracy is
     // 10 m or better. This gate does not improve the device's GPS fix.
-    const MAX_PING_ACCURACY_M = 10;
+    const MAX_PING_ACCURACY_M = 50;
 
     const statusEl = document.getElementById("status");
     const sendBtn = document.getElementById("send");
